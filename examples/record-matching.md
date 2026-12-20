@@ -1,6 +1,6 @@
 # Jev for matching duplicate records
 
-Yes. For each candidate pair, one Score question with three levels (different, possibly related, same) decides whether to leave the records apart, ask a person or merge them, and a few yes/no questions in the same request show which fields disagree. In TypeSafe's cookbook on 450 beer-catalogue pairs, 360 were left unlinked, 40 merged and 50 sent to a curator.
+Yes. For each candidate pair, one Score question with three levels (different, possibly related, same) decides whether to leave the records apart, ask a person or merge them, and a few yes/no questions in the same request show which fields disagree. In TypeSafe's cookbook on 450 pairs of album records, 314 were left unlinked, 79 went to a curator and 57 were recommended for merging.
 
 **Fit:** Good fit
 
@@ -20,28 +20,28 @@ Send this to `POST https://api.typesafe.ai/v1/systemone` with your own TypeSafe 
 ```json
 {
   "model": "jev-latest",
-  "state": "Record A: Harbour Amber Ale · Northgate Brewing · American Amber · 5.5%\nRecord B: Northgate Harbour Amber - Pomegranate Edition · Northgate Brewing Co. · Fruit Beer · 5.5%",
+  "state": "Record A: Harbour Lights · The Northgate Trio · 1973 · Amber Records\nRecord B: Harbour Lights (Remastered) · Northgate Trio · 2008 · Amber",
   "questions": {
     "same": {
       "type": "score",
-      "instructions": "Do these two records describe the same product?",
+      "instructions": "Do these two records describe the same album?",
       "criteria": [
-        "Different product",
-        "Related, but possibly not the same",
-        "Same product"
+        "Different albums",
+        "Related, but possibly not the same: a reissue, live or special edition",
+        "Same album"
       ]
     },
-    "brewery_matches": {
+    "title_matches": {
       "type": "noul",
-      "instructions": "Do the two records name the same brewery?"
+      "instructions": "Do the two records give the same title?"
     },
-    "style_matches": {
+    "artist_matches": {
       "type": "noul",
-      "instructions": "Do the two records describe the same style?"
+      "instructions": "Do the two records name the same artist?"
     },
-    "strength_matches": {
+    "label_matches": {
       "type": "noul",
-      "instructions": "Do the two records give the same alcohol content?"
+      "instructions": "Do the two records name the same record label?"
     }
   }
 }

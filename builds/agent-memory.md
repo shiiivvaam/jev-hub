@@ -5,9 +5,9 @@
 ## [jevmem: say it once to Claude Code](https://github.com/Avinash-jetwani/jevmem)
 By [Avinash Jetwani](https://github.com/Avinash-jetwani), 2026-09-22
 
-Saves decisions and rules from Claude Code chats and brings the relevant ones back next session.
+Saves your project's decisions and rules to a file in the repo, and checks what Claude Code, Cursor or Codex are about to do against them.
 
-How Jev is used: Jev picks which saved notes apply and checks commands and edits against your saved rules before they run.
+How Jev is used: Jev answers small yes/no questions about what is worth saving and whether a command or edit breaks a saved rule; ordinary code acts on the probabilities.
 
 ## [Jev-Mem: agent memory with a fast controller](https://github.com/libingzheren/Jev-Mem)
 By [Bingzhe Li](https://github.com/libingzheren), 2026-09-20

@@ -231,7 +231,7 @@
       "A broad but right label is more useful than a precise but wrong one."
     ],
     "avoid_when": [
-      "Every document must get a precise label with no review. Plan for the unsure half.",
+      "Every document must get a precise label with no review. Plan for the unsure ones.",
       "Your labels are not described anywhere. Each option needs words that describe what belongs in it."
     ],
     "url": "https://jevhub.io/use-cases/document-classification"

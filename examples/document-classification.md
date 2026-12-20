@@ -1,6 +1,6 @@
 # Jev for classifying documents into many categories
 
-Yes, and its confidence tells you which answers to trust. In TypeSafe's cookbook, 60 company annual reports were classified into 75 industry groups with one Choice question each. A confidence cutoff of 0.9 split them in half: the confident half was right 90% of the time, the other half 40%, and reporting that half one level up the hierarchy raised it to 70%.
+Yes, and its confidence tells you which answers to trust. In TypeSafe's cookbook, 60 company annual reports were classified into 75 industry groups with one Choice question each. At a confidence cutoff of 0.9, the 28 confident answers were right 93% of the time and the other 32 half the time, and reporting those one level up the hierarchy raised them to 78%.
 
 **Fit:** Good fit
 
@@ -10,7 +10,7 @@ Yes, and its confidence tells you which answers to trust. In TypeSafe's cookbook
 - A broad but right label is more useful than a precise but wrong one.
 
 **Avoid when**
-- Every document must get a precise label with no review. Plan for the unsure half.
+- Every document must get a precise label with no review. Plan for the unsure ones.
 - Your labels are not described anywhere. Each option needs words that describe what belongs in it.
 
 ## Example request

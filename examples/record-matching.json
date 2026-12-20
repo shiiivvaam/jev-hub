@@ -1,27 +1,27 @@
 {
   "model": "jev-latest",
-  "state": "Record A: Harbour Amber Ale · Northgate Brewing · American Amber · 5.5%\nRecord B: Northgate Harbour Amber - Pomegranate Edition · Northgate Brewing Co. · Fruit Beer · 5.5%",
+  "state": "Record A: Harbour Lights · The Northgate Trio · 1973 · Amber Records\nRecord B: Harbour Lights (Remastered) · Northgate Trio · 2008 · Amber",
   "questions": {
     "same": {
       "type": "score",
-      "instructions": "Do these two records describe the same product?",
+      "instructions": "Do these two records describe the same album?",
       "criteria": [
-        "Different product",
-        "Related, but possibly not the same",
-        "Same product"
+        "Different albums",
+        "Related, but possibly not the same: a reissue, live or special edition",
+        "Same album"
       ]
     },
-    "brewery_matches": {
+    "title_matches": {
       "type": "noul",
-      "instructions": "Do the two records name the same brewery?"
+      "instructions": "Do the two records give the same title?"
     },
-    "style_matches": {
+    "artist_matches": {
       "type": "noul",
-      "instructions": "Do the two records describe the same style?"
+      "instructions": "Do the two records name the same artist?"
     },
-    "strength_matches": {
+    "label_matches": {
       "type": "noul",
-      "instructions": "Do the two records give the same alcohol content?"
+      "instructions": "Do the two records name the same record label?"
     }
   }
 }

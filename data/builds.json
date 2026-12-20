@@ -712,8 +712,8 @@
   {
     "slug": "jevmem",
     "title": "jevmem: say it once to Claude Code",
-    "summary": "Saves decisions and rules from Claude Code chats and brings the relevant ones back next session.",
-    "how_jev_is_used": "Jev picks which saved notes apply and checks commands and edits against your saved rules before they run.",
+    "summary": "Saves your project's decisions and rules to a file in the repo, and checks what Claude Code, Cursor or Codex are about to do against them.",
+    "how_jev_is_used": "Jev answers small yes/no questions about what is worth saving and whether a command or edit breaks a saved rule; ordinary code acts on the probabilities.",
     "category": "Agent memory",
     "author": {
       "name": "Avinash Jetwani",

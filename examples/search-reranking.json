@@ -2,15 +2,13 @@
   "model": "jev-latest",
   "state": "Query: When can a court refuse to enforce an arbitration clause in an employment contract?\nCandidate: ...the clause was unconscionable because the employee had no meaningful opportunity to negotiate its terms...",
   "questions": {
-    "relevance": {
-      "type": "score",
-      "instructions": "How well does this passage answer the query?",
-      "criteria": [
-        "Unrelated",
-        "Same topic, does not answer",
-        "Partly answers",
-        "Answers the query"
-      ]
+    "answers_query": {
+      "type": "noul",
+      "instructions": "Does this passage answer the query?",
+      "criteria": {
+        "true": "The passage states the rule the query asks about",
+        "false": "The passage is only on a similar topic"
+      }
     }
   }
 }
