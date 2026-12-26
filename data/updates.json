@@ -1,8 +1,8 @@
 [
   {
     "date": "2026-12-20",
-    "title": "Jev 1.16: half price until 31 December, and support until 2028",
-    "summary": "On 16 December 2026 TypeSafe AI released Jev 1.16 (jev-1.16.0), the first model under its new long-term support promise, which it calls LTSafe: the model will keep running until at least 16 December 2028, with at least 12 months' notice before it is retired. It costs $0.021 per million input tokens until 31 December 2026, half the usual $0.042, and output stays free. TypeSafe says it improves on Jev 1.14 for almost all uses but publishes no benchmarks. The default alias, jev-latest, still points to Jev 1.14.",
+    "title": "Jev 1.16: supported until 2028, and now tested",
+    "summary": "On 16 December 2026 TypeSafe AI released Jev 1.16 (jev-1.16.0), the first model under its new long-term support promise, which it calls LTSafe: the model will keep running until at least 16 December 2028, with at least 12 months' notice before it is retired. It launched at half price, $0.021 per million input tokens, and goes to the standard $0.042 on 1 January 2027; output is free. TypeSafe published no benchmarks, but outside tests have followed: Artificial Analysis scores Jev 1.16 at 73 on its Decision Index, up from 66 for Jev 1.14. The default alias, jev-latest, still points to Jev 1.14.",
     "url": "https://jevhub.io/updates/jev-1-16-long-term-support-half-price",
     "sources": [
       {
@@ -10,7 +10,7 @@
         "url": "https://typesafe.ai/blog/jev-1-16"
       },
       {
-        "label": "TypeSafe docs: Models, aliases and prices (read 20 December 2026)",
+        "label": "TypeSafe docs: Models, aliases and prices (read 26 December 2026)",
         "url": "https://docs.typesafe.ai/models"
       },
       {
@@ -34,12 +34,20 @@
         "url": "https://x.com/NikolasGoebel/status/2133556643652657653"
       },
       {
-        "label": "Google: Gemini Decision 2",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        "label": "Artificial Analysis: Jev 1.16 (read 26 December 2026)",
+        "url": "https://artificialanalysis.ai/decision-models/jev-1-16"
       },
       {
-        "label": "Artificial Analysis: Gemini Decision 2",
+        "label": "Artificial Analysis: Jev 1.14 (read 26 December 2026)",
+        "url": "https://artificialanalysis.ai/decision-models/jev-1-14"
+      },
+      {
+        "label": "Artificial Analysis: Gemini Decision 2 (read 26 December 2026)",
         "url": "https://artificialanalysis.ai/decision-models/gemini-decision-2"
+      },
+      {
+        "label": "Mastra Research: Jev 1.16 and Gemini Decision 2 Pushed the Pareto Frontier (21 December 2026)",
+        "url": "https://mastra.ai/research/decision-models-pareto-frontier"
       }
     ]
   },
