@@ -253,6 +253,7 @@ Filter and search them all at [jevhub.io/builds](https://jevhub.io/builds). Made
 - [Jev vs Perplexity Decider](https://jevhub.io/jev-vs-perplexity-decider)
 - [Jev vs Liquid d1.3-ultra](https://jevhub.io/jev-vs-liquid-d1-ultra)
 - [Jev vs Snowflake Decision](https://jevhub.io/jev-vs-snowflake-decision)
+- [Jev vs Salesforce Koa](https://jevhub.io/jev-vs-salesforce-koa)
 - [Jev vs Gemini Decision 1](https://jevhub.io/jev-vs-gemini-decision-1)
 - [Jev vs Mercury Decide](https://jevhub.io/jev-vs-mercury-decide)
 - [Jev vs ChatGPT, Claude and other LLMs](https://jevhub.io/jev-vs-llms)
