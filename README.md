@@ -194,7 +194,7 @@ Jev lists **$0.042 per million input tokens**, with no charge for output (checke
 
 ## What people are building
 
-249 community projects, each credited to its author and linked to the original. Jev Hub has not tested them: read the source before relying on one.
+250 community projects, each credited to its author and linked to the original. Jev Hub has not tested them: read the source before relying on one.
 
 **Curated picks**
 
@@ -217,7 +217,7 @@ Jev lists **$0.042 per million input tokens**, with no charge for output (checke
 
 **Browse by topic**
 
-- [Coding agents](./builds/coding-agents.md) (27)
+- [Coding agents](./builds/coding-agents.md) (28)
 - [Code search](./builds/code-search.md) (11)
 - [Computer and browser use](./builds/computer-and-browser-use.md) (22)
 - [Voice control](./builds/voice-control.md) (9)

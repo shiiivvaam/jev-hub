@@ -253,6 +253,22 @@
     "jev_hub_page": "https://jevhub.io/builds/shapeshift"
   },
   {
+    "slug": "for-you-feed-agent-swarms",
+    "title": "A \"For You\" feed for swarms of AI agents",
+    "summary": "Gives every agent in a large team its own feed of updates, so it reads only what matters to its work.",
+    "how_jev_is_used": "Each time an agent posts to the shared board, Jev scores how relevant the post is to every other agent's task: ignore, queue or urgent. The author tested it in teams of up to 132 agents and reports far fewer notifications than messaging everyone, but notes there were too few runs to prove the feed itself made the difference.",
+    "category": "Coding agents",
+    "author": {
+      "name": "Ishaan",
+      "handle": "@IshaanGoyal05",
+      "url": "https://x.com/IshaanGoyal05"
+    },
+    "link": "https://x.com/IshaanGoyal05/status/2130821580427243916",
+    "published": "2026-12-10",
+    "added_to_jev_hub": "2026-12-28",
+    "jev_hub_page": "https://jevhub.io/builds/for-you-feed-agent-swarms"
+  },
+  {
     "slug": "client-follow-up-agent-jev",
     "title": "A client follow-up agent with Jev matching requests",
     "summary": "An agent built on an open harness that matches client requests to the right GitHub issue.",

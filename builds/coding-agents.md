@@ -1,6 +1,6 @@
 # Coding agents: community builds with Jev
 
-27 projects, each credited to its author and linked to the original. Jev Hub has not tested them: read the source before relying on one. Browse them all with filters on [jevhub.io/builds](https://jevhub.io/builds/topic/coding-agents).
+28 projects, each credited to its author and linked to the original. Jev Hub has not tested them: read the source before relying on one. Browse them all with filters on [jevhub.io/builds](https://jevhub.io/builds/topic/coding-agents).
 
 ## [Jev Review: staged code review](https://github.com/devagrawal09/jev-review)
 By [Dev Agrawal](https://github.com/devagrawal09), 2026-09-16
@@ -8,6 +8,13 @@ By [Dev Agrawal](https://github.com/devagrawal09), 2026-09-16
 A code-review workflow for diffs or whole codebases, with a quiet local dashboard.
 
 How Jev is used: Code orchestrates the review; Jev handles bounded judgements at each stage: a risk matrix, file profiles, evidence selection and severity scores.
+
+## [A "For You" feed for swarms of AI agents](https://x.com/IshaanGoyal05/status/2130821580427243916)
+By [Ishaan](https://x.com/IshaanGoyal05), 2026-12-10
+
+Gives every agent in a large team its own feed of updates, so it reads only what matters to its work.
+
+How Jev is used: Each time an agent posts to the shared board, Jev scores how relevant the post is to every other agent's task: ignore, queue or urgent. The author tested it in teams of up to 132 agents and reports far fewer notifications than messaging everyone, but notes there were too few runs to prove the feed itself made the difference.
 
 ## [A client follow-up agent with Jev matching requests](https://x.com/akshay_pachaar/status/2109909532352917658)
 By [Akshay 🚀](https://x.com/akshay_pachaar), 2026-10-13
